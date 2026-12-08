@@ -1,0 +1,9 @@
+[project]
+name = "saulhoward-com"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "ghp-import>=2.1.0",
+    "markdown>=3.11.2",
+    "pelican>=4.12.0",
+]
